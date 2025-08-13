@@ -1,11 +1,11 @@
 ID,Title,Preconditions,Steps,Expected,Priority,Type
-TC_IMS_001,Login with valid credentials,App reachable,Navigate to login, enter valid username and password, click Login,Dashboard displayed,High,Functional
-TC_IMS_002,Login with invalid password,App reachable,Enter valid username and invalid password and submit,Error message displayed,High,Negative
-TC_IMS_003,Add new product,Logged in,Open Add Product, fill name, price, stock, submit,Product visible in list,High,Functional
-TC_IMS_004,Edit product quantity,Logged in and product exists,Search product, open Edit, change quantity, save,Quantity updated in list,High,Functional
-TC_IMS_005,Delete product,Logged in and product exists,Select product, click Delete, confirm,Product removed from list,High,Functional
-TC_IMS_006,Search product by name,Logged in and product exists,Enter name in search, submit,Matching product rows shown,Medium,Functional
-TC_IMS_007,Low stock alert,Logged in and product exists,Set stock below threshold,Low stock indicator shown,Medium,Functional
-TC_IMS_008,Field validation on Add Product,Logged in,Leave mandatory fields empty and submit,Inline validation shown,High,UI
-TC_IMS_009,Session logout,Logged in,Click Logout,Login page shown,Medium,Functional
-TC_IMS_010,Cross-browser open,App reachable,Open in Chrome and Edge,Layout renders without overlap,Low,UI
+TC_IMS_001,Login with valid credentials,App reachable,"Navigate to login, enter valid username and password, click Login",Dashboard displayed,High,Functional
+TC_IMS_002,Login with invalid password,App reachable,"Enter valid username and invalid password and submit",Error message displayed,High,Negative
+TC_IMS_003,Add new product,Logged in,"Open Add Product, fill name, price, stock, submit",Product visible in list,High,Functional
+TC_IMS_004,Edit product quantity,"Logged in and product exists","Search product, open Edit, change quantity, save",Quantity updated in list,High,Functional
+TC_IMS_005,Delete product,"Logged in and product exists","Select product, click Delete, confirm",Product removed from list,High,Functional
+TC_IMS_006,Search product by name,"Logged in and product exists","Enter name in search, submit",Matching product rows shown,Medium,Functional
+TC_IMS_007,Low stock alert,"Logged in and product exists","Set stock below threshold",Low stock indicator shown,Medium,Functional
+TC_IMS_008,Field validation on Add Product,Logged in,"Leave mandatory fields empty and submit",Inline validation shown,High,UI
+TC_IMS_009,Session logout,Logged in,"Click Logout",Login page shown,Medium,Functional
+TC_IMS_010,Cross-browser open,App reachable,"Open in Chrome and Edge",Layout renders without overlap,Low,UI

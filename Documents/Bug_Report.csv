@@ -1,4 +1,4 @@
 BugID,Title,Severity,Priority,Status,Steps,Expected,Actual,Module
-BUG_IMS_001,Low stock alert missing at zero,High,High,Open,Reduce a product qty to 0 and refresh dashboard,Low stock banner displayed,No banner shown,Dashboard
-BUG_IMS_002,Search not trimming spaces,Medium,Medium,Open,Enter '  pen  ' and search,Results for 'pen' shown,No results,Products
-BUG_IMS_003,Edit product allows negative price,High,High,Open,Open Edit, set price -1, save,Validation error,Record saved,Products
+BUG_IMS_001,Low stock alert missing at zero,High,High,Open,"Reduce a product qty to 0 and refresh dashboard",Low stock banner displayed,No banner shown,Dashboard
+BUG_IMS_002,Search not trimming spaces,Medium,Medium,Open,"Enter '  pen  ' and search",Results for 'pen' shown,No results,Products
+BUG_IMS_003,Edit product allows negative price,High,High,Open,"Open Edit, set price -1, save",Validation error,Record saved,Products
